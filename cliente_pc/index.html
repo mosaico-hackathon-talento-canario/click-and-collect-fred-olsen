@@ -75,7 +75,7 @@
 <div id="cargando" role="status">
   <div class="rueda" aria-hidden="true"></div>
   <p>Cargando Click &amp; Collect a bordo…</p>
-  <p class="ayuda">¿Esta pantalla no cambia? Abre esta página desde un servidor local (por ejemplo <code>npx serve</code>). El navegador no permite leer <code>../App_v2.jsx</code> desde <code>file://</code>.</p>
+  <p class="ayuda">¿Esta pantalla no cambia? Abre esta página desde un servidor local (por ejemplo <code>npx serve</code>). El navegador no permite leer <code>../src/App.jsx</code> desde <code>file://</code>.</p>
 </div>
 
 <!-- React 18 (producción, minificado) -->
@@ -115,7 +115,7 @@
 </script>
 
 <!-- La app compartida -->
-<script type="text/babel" data-presets="env,react" src="../App_v2.jsx"></script>
+<script type="text/babel" data-presets="env,react" src="../src/App.jsx"></script>
 
 <!-- Montaje -->
 <script type="text/babel" data-presets="env,react">ReactDOM.createRoot(document.getElementById('root')).render(<App/>);</script>
