@@ -39,8 +39,4 @@ Abre <http://localhost:8000>.
 | `data/` | Catálogo de la cafetería |
 | `assets/` | Logotipos |
 
-## Equipo
-
-Alejandro Delgado · Javier Ruano
-
 > Es un prototipo de hackathon, no un producto oficial de Fred. Olsen Express. Los pagos son simulados.
